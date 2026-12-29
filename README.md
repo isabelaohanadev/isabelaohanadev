@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/isabelaohanadev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Developer;GitHub+Certified+%C2%B7+GH-900+%C2%B7+GH-100;ADS+student+%40+Universidade+Christus;Always+learning%2C+always+building" alt="Software Developer · GitHub Certified · GH-900 · GH-100" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Developer;Microsoft+Certified+%C2%B7+GH-900+%C2%B7+GH-100;ADS+student+%40+Universidade+Christus;Always+learning%2C+always+building" alt="Software Developer · Microsoft Certified · GH-900 · GH-100" />
   </a>
 </div>
 
@@ -26,7 +26,7 @@
   <p>
     💻 Software developer and technology student, passionate about programming and software engineering<br><br>
     🎓 Análise e Desenvolvimento de Sistemas · Universidade Christus<br><br>
-    🏅 GitHub Certified: <strong>Foundations (GH-900)</strong> and <strong>Administration (GH-100)</strong><br><br>
+    🏅 Microsoft Certified: <strong>GitHub Foundations (GH-900)</strong> and <strong>GitHub Administration (GH-100)</strong><br><br>
     🚀 Always learning, building projects, and exploring new ideas — from the web and the cloud to games and 3D
   </p>
 </div>
