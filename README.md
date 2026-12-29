@@ -31,6 +31,24 @@
   </p>
 </div>
 
+```json
+{
+  "name": "Isabela Ohana",
+  "role": "Software Developer",
+  "company": "Ponce Tech",
+  "education": {
+    "course": "Análise e Desenvolvimento de Sistemas",
+    "university": "Universidade Christus"
+  },
+  "certifications": [
+    "Microsoft Certified: GitHub Foundations (GH-900)",
+    "Microsoft Certified: GitHub Administration (GH-100)"
+  ],
+  "interests": ["Software Engineering", "Web", "Cloud & DevOps", "Games & 3D"],
+  "motto": "Always learning, always building 🚀"
+}
+```
+
 <br>
 
 <div align="center">
