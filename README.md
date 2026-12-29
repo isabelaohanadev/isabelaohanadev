@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/isabelaohanadev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Developer;Microsoft+Certified+%C2%B7+GH-900+%C2%B7+GH-100;ADS+student+%40+Universidade+Christus;Always+learning%2C+always+building" alt="Software Developer · Microsoft Certified · GH-900 · GH-100" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Developer;Microsoft+Certified+%C2%B7+GH-900+%C2%B7+GH-100;Always+learning%2C+always+building" alt="Software Developer · Microsoft Certified · GH-900 · GH-100" />
   </a>
 </div>
 
