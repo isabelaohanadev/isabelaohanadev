@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="./banner.png" alt="Hello, I'm Isabela Ohana! Software Developer" />
+  <img width="100%" src="./banner.gif" alt="hello! I’m Isabela Ohana, Software Engineer specializing in Backend, Cloud, DevOps and AI" />
 </div>
 
 <div align="center">
   <a href="https://github.com/isabelaohanadev">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Developer;Microsoft+Certified+%C2%B7+GH-900+%C2%B7+GH-100;Always+learning%2C+always+building" alt="Software Developer · Microsoft Certified · GH-900 · GH-100" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1000&color=6A92FA&center=true&vCenter=true&width=600&lines=Software+Engineer;Backend+%C2%B7+Cloud+%C2%B7+DevOps+%C2%B7+AI;Microsoft+Certified+%C2%B7+GH-900+%C2%B7+GH-100;Always+learning%2C+always+building" alt="Software Engineer · Backend · Cloud · DevOps · AI · Microsoft Certified · GH-900 · GH-100" />
   </a>
 </div>
 
@@ -24,18 +24,19 @@
 <div align="center">
   <h2>👩‍💻 About me</h2>
   <p>
-    💻 Software developer and technology student, passionate about programming and software engineering<br><br>
+    💻 Software Engineer specializing in <strong>Backend, Cloud, DevOps and AI Engineering</strong><br><br>
     🎓 Análise e Desenvolvimento de Sistemas · Universidade Christus<br><br>
     🏅 Microsoft Certified: <strong>GitHub Foundations (GH-900)</strong> and <strong>GitHub Administration (GH-100)</strong><br><br>
-    🚀 Always learning, building projects, and exploring new ideas — from the web and the cloud to games and 3D
+    🚀 Always learning, building projects, and exploring new ideas
   </p>
 </div>
 
 ```json
 {
   "name": "Isabela Ohana",
-  "role": "Software Developer",
+  "role": "Software Engineer",
   "company": "Ponce Tech",
+  "focus": ["Backend", "Cloud", "DevOps", "AI Engineering"],
   "education": {
     "course": "Análise e Desenvolvimento de Sistemas",
     "university": "Universidade Christus"
@@ -44,7 +45,6 @@
     "Microsoft Certified: GitHub Foundations (GH-900)",
     "Microsoft Certified: GitHub Administration (GH-100)"
   ],
-  "interests": ["Software Engineering", "Web", "Cloud & DevOps", "Games & 3D"],
   "motto": "Always learning, always building 🚀"
 }
 ```
@@ -52,27 +52,81 @@
 <br>
 
 <div align="center">
+  <h2>🎯 What I focus on</h2>
+  <table>
+    <tr>
+      <td align="center" width="50%" valign="top">
+        <h3>🧱 Software Engineering</h3>
+        <p>Backend engineering, software architecture, Java, Spring Boot, databases, testing and distributed systems.</p>
+      </td>
+      <td align="center" width="50%" valign="top">
+        <h3>⚙️ DevOps Engineering</h3>
+        <p>CI/CD, automation, GitHub Actions, infrastructure as code, observability and security.</p>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%" valign="top">
+        <h3>☁️ Cloud Engineering</h3>
+        <p>Cloud architecture, managed services, infrastructure, scalability and application delivery.</p>
+      </td>
+      <td align="center" width="50%" valign="top">
+        <h3>🤖 AI Engineering</h3>
+        <p>AI-powered applications, agents, tool integrations, MCP and multi-agent systems.</p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<br>
+
+<div align="center">
   <h2>🛠️ Tech stack</h2>
   <table>
     <tr>
-      <td align="center"><strong>Languages</strong></td>
-      <td><img height="40" src="https://skillicons.dev/icons?i=js,ts,py,java,cpp" alt="JavaScript, TypeScript, Python, Java, C++" /></td>
+      <td align="center"><strong>Frontend</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS" /></td>
     </tr>
     <tr>
-      <td align="center"><strong>Web &amp; Data</strong></td>
-      <td><img height="40" src="https://skillicons.dev/icons?i=html,css,react,nodejs,mysql" alt="HTML, CSS, React, Node.js, MySQL" /></td>
+      <td align="center"><strong>Backend</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=py,flask,django,java,spring,nodejs" alt="Python, Flask, Django, Java, Spring, Node.js" /></td>
     </tr>
     <tr>
-      <td align="center"><strong>Cloud &amp; DevOps</strong></td>
-      <td><img height="40" src="https://skillicons.dev/icons?i=azure,aws,docker,git,github" alt="Azure, AWS, Docker, Git, GitHub" /></td>
+      <td align="center"><strong>Databases</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=postgres,prisma,mysql" alt="PostgreSQL, Prisma, MySQL" /></td>
     </tr>
     <tr>
-      <td align="center"><strong>Games &amp; 3D</strong></td>
-      <td><img height="40" src="https://skillicons.dev/icons?i=unity,unreal,blender" alt="Unity, Unreal Engine, Blender" /></td>
+      <td align="center"><strong>Cloud</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=azure,aws" alt="Azure, AWS" /></td>
     </tr>
     <tr>
-      <td align="center"><strong>Systems &amp; Hardware</strong></td>
-      <td><img height="40" src="https://skillicons.dev/icons?i=linux,windows,apple,raspberrypi" alt="Linux, Windows, macOS, Raspberry Pi" /></td>
+      <td align="center"><strong>DevOps</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/GitHub%20Actions-242938?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+        <img src="https://img.shields.io/badge/GitHub%20Projects-242938?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Projects" />
+        <img src="https://img.shields.io/badge/CI%2FCD-242938?style=for-the-badge" alt="CI/CD" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Security</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Semgrep-242938?style=for-the-badge" alt="Semgrep" />
+        <img src="https://img.shields.io/badge/Static%20analysis-242938?style=for-the-badge" alt="Static analysis" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>AI</strong></td>
+      <td>
+        <img src="https://img.shields.io/badge/Claude-242938?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude" />
+        <img src="https://img.shields.io/badge/Claude%20Code-242938?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Environment</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=docker,git,github,linux,windows,apple" alt="Docker, Git, GitHub, Linux, Windows, macOS" /></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Games, 3D &amp; IoT</strong></td>
+      <td><img height="40" src="https://skillicons.dev/icons?i=unity,unreal,blender,cpp,raspberrypi" alt="Unity, Unreal Engine, Blender, C++, Raspberry Pi" /></td>
     </tr>
   </table>
 </div>
